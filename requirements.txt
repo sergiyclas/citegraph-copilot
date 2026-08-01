@@ -19,3 +19,8 @@ fastmcp~=3.4
 
 neo4j~=6.0
 numpy~=2.1
+
+# Test-only, but pinned here so CI installs one set of requirements.
+pytest~=8.3
+pytest-asyncio~=1.0
+ruff~=0.9

@@ -1,0 +1,122 @@
+services:
+  neo4j:
+    # Pinned to a minor, not the floating 2026-community tag: a rebuild three
+    # months from now must not silently pick up a different Cypher dialect.
+    image: neo4j:2026.06-community
+    ports:
+      - "${NEO4J_HTTP_PORT:-7474}:7474"
+      - "${NEO4J_BOLT_PORT:-7687}:7687"
+    environment:
+      NEO4J_AUTH: "${NEO4J_USER:-neo4j}/${NEO4J_PASSWORD:-citegraph}"
+      NEO4J_server_memory_heap_max__size: 1G
+      NEO4J_server_memory_pagecache_size: 512M
+      NEO4J_db_transaction_timeout: 30s
+    volumes:
+      - neo4j_data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u $${NEO4J_USER:-neo4j} -p $${NEO4J_PASSWORD:-citegraph} 'RETURN 1' || exit 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+      start_period: 60s
+
+  # One-shot. Everything downstream waits for it to finish, so the first question
+  # after `docker compose up` hits a populated graph rather than an empty one.
+  graph-loader:
+    build: .
+    command: python scripts/load_dump.py
+    env_file: .env
+    environment:
+      NEO4J_URI: bolt://neo4j:7687
+    volumes:
+      - ./data/graph:/app/data/graph:ro
+    depends_on:
+      neo4j:
+        condition: service_healthy
+    restart: "no"
+
+  mcp:
+    build: .
+    command: python -m app.mcp.server
+    ports:
+      - "${MCP_PORT:-8931}:8931"
+    env_file: .env
+    environment:
+      NEO4J_URI: bolt://neo4j:7687
+    depends_on:
+      neo4j:
+        condition: service_healthy
+      graph-loader:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import httpx,sys; sys.exit(0 if httpx.get('http://localhost:8931/health', timeout=5).status_code==200 else 1)\""]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+
+  graph-analyst:
+    build: .
+    command: python -m services.graph_analyst.server
+    ports:
+      - "${GRAPH_ANALYST_PORT:-9101}:9101"
+    env_file: .env
+    environment:
+      NEO4J_URI: bolt://neo4j:7687
+      MCP_URL: http://mcp:8931/mcp
+    depends_on:
+      mcp:
+        condition: service_healthy
+    healthcheck: &agent_card_healthcheck
+      test: ["CMD-SHELL", "python -c \"import httpx,sys,os; p=os.environ.get('PORT','9101'); sys.exit(0 if httpx.get(f'http://localhost:{p}/.well-known/agent-card.json', timeout=5).status_code==200 else 1)\""]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+
+  literature-scout:
+    build: .
+    command: python -m services.literature_scout.server
+    ports:
+      - "${LITERATURE_SCOUT_PORT:-9102}:9102"
+    env_file: .env
+    environment:
+      PORT: "9102"
+    healthcheck: *agent_card_healthcheck
+
+  critic:
+    build: .
+    command: python -m services.critic.server
+    ports:
+      - "${CRITIC_PORT:-9103}:9103"
+    env_file: .env
+    environment:
+      PORT: "9103"
+    healthcheck: *agent_card_healthcheck
+
+  api:
+    build: .
+    command: uvicorn main:app --host 0.0.0.0 --port 8070
+    ports:
+      - "${API_PORT:-8070}:8070"
+    env_file: .env
+    environment:
+      NEO4J_URI: bolt://neo4j:7687
+      MCP_URL: http://mcp:8931/mcp
+      GRAPH_ANALYST_URL: http://graph-analyst:9101
+      LITERATURE_SCOUT_URL: http://literature-scout:9102
+      CRITIC_URL: http://critic:9103
+      CHECKPOINT_BACKEND: sqlite
+    volumes:
+      - checkpoints:/app/app/data
+    depends_on:
+      graph-analyst:
+        condition: service_healthy
+      literature-scout:
+        condition: service_healthy
+      critic:
+        condition: service_healthy
+
+volumes:
+  neo4j_data:
+  checkpoints:
