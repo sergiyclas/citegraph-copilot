@@ -1,0 +1,18 @@
+{
+  "built_by": "scripts/build_dump.py",
+  "paper_count": 800,
+  "edge_count": 2456,
+  "mean_degree": 6.14,
+  "largest_component": 799,
+  "largest_component_fraction": 0.999,
+  "seed_count": 30,
+  "embedding_model": "text-embedding-3-small",
+  "embedding_dim": 1536,
+  "sources": {
+    "metadata": "arXiv API (CC0)",
+    "citations": "Semantic Scholar Graph API (identifier pairs only)"
+  },
+  "embedding_row_order": "papers.jsonl.gz file order",
+  "embedding_first_id": "0306050",
+  "embedding_last_id": "2607.28611"
+}

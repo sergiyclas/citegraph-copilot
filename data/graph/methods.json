@@ -1,0 +1,3968 @@
+{
+  "extraction_model": "gpt-4o-mini",
+  "embedding_model": "text-embedding-3-small",
+  "methods": [
+    {
+      "name": "RAG",
+      "aliases": [],
+      "paper_count": 132
+    },
+    {
+      "name": "LoRA",
+      "aliases": [
+        "LoRA-α"
+      ],
+      "paper_count": 76
+    },
+    {
+      "name": "BERT",
+      "aliases": [
+        "Bert"
+      ],
+      "paper_count": 19
+    },
+    {
+      "name": "FlashAttention",
+      "aliases": [],
+      "paper_count": 19
+    },
+    {
+      "name": "BM25",
+      "aliases": [],
+      "paper_count": 14
+    },
+    {
+      "name": "GraphRAG",
+      "aliases": [],
+      "paper_count": 13
+    },
+    {
+      "name": "Mixture-of-Experts",
+      "aliases": [
+        "Mixture of Experts",
+        "mixture-of-experts"
+      ],
+      "paper_count": 11
+    },
+    {
+      "name": "RoBERTa",
+      "aliases": [],
+      "paper_count": 9
+    },
+    {
+      "name": "LLaMA",
+      "aliases": [
+        "Llama"
+      ],
+      "paper_count": 9
+    },
+    {
+      "name": "reinforcement learning",
+      "aliases": [
+        "Reinforcement Learning"
+      ],
+      "paper_count": 9
+    },
+    {
+      "name": "KV cache",
+      "aliases": [
+        "KV Cache",
+        "KV-cache"
+      ],
+      "paper_count": 9
+    },
+    {
+      "name": "linear attention",
+      "aliases": [],
+      "paper_count": 8
+    },
+    {
+      "name": "rotary position embeddings",
+      "aliases": [],
+      "paper_count": 8
+    },
+    {
+      "name": "GPT-3",
+      "aliases": [],
+      "paper_count": 7
+    },
+    {
+      "name": "RoPE",
+      "aliases": [],
+      "paper_count": 7
+    },
+    {
+      "name": "sparse attention",
+      "aliases": [
+        "Sparse Attention"
+      ],
+      "paper_count": 6
+    },
+    {
+      "name": "CLIP",
+      "aliases": [],
+      "paper_count": 6
+    },
+    {
+      "name": "QLoRA",
+      "aliases": [],
+      "paper_count": 6
+    },
+    {
+      "name": "GPT-2",
+      "aliases": [],
+      "paper_count": 5
+    },
+    {
+      "name": "Mamba",
+      "aliases": [],
+      "paper_count": 5
+    },
+    {
+      "name": "parameter-efficient fine-tuning",
+      "aliases": [
+        "Parameter-Efficient Fine-Tuning"
+      ],
+      "paper_count": 5
+    },
+    {
+      "name": "Locality Sensitive Hashing",
+      "aliases": [
+        "Locality-Sensitive Hashing",
+        "locality sensitive hashing",
+        "locality-sensitive hashing"
+      ],
+      "paper_count": 4
+    },
+    {
+      "name": "GLUE",
+      "aliases": [],
+      "paper_count": 4
+    },
+    {
+      "name": "Longformer",
+      "aliases": [],
+      "paper_count": 4
+    },
+    {
+      "name": "prefix-tuning",
+      "aliases": [
+        "Prefix Tuning",
+        "prefix tuning"
+      ],
+      "paper_count": 4
+    },
+    {
+      "name": "FlashAttention-2",
+      "aliases": [
+        "FlashAttention2"
+      ],
+      "paper_count": 4
+    },
+    {
+      "name": "sliding-window attention",
+      "aliases": [
+        "sliding window attention"
+      ],
+      "paper_count": 4
+    },
+    {
+      "name": "retrieval-augmented generation",
+      "aliases": [],
+      "paper_count": 4
+    },
+    {
+      "name": "state-space models",
+      "aliases": [
+        "state space models"
+      ],
+      "paper_count": 4
+    },
+    {
+      "name": "GRPO",
+      "aliases": [],
+      "paper_count": 4
+    },
+    {
+      "name": "encoder-decoder",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "SQuAD",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "multitask learning",
+      "aliases": [
+        "multi-task learning"
+      ],
+      "paper_count": 3
+    },
+    {
+      "name": "positional encoding",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "Reformer",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "ColBERT",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "Linformer",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "linear transformers",
+      "aliases": [
+        "Linear Transformers",
+        "linear Transformers"
+      ],
+      "paper_count": 3
+    },
+    {
+      "name": "BitFit",
+      "aliases": [
+        "Bitfit"
+      ],
+      "paper_count": 3
+    },
+    {
+      "name": "state space model",
+      "aliases": [
+        "State-Space Model",
+        "state-space model"
+      ],
+      "paper_count": 3
+    },
+    {
+      "name": "InstructGPT",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "RAPTOR",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "softmax attention",
+      "aliases": [
+        "Softmax Attention"
+      ],
+      "paper_count": 3
+    },
+    {
+      "name": "Gated DeltaNet",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "query expansion",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "LoCoMo",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "RULER",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "Group Relative Policy Optimization",
+      "aliases": [
+        "group-relative policy optimization"
+      ],
+      "paper_count": 3
+    },
+    {
+      "name": "llama.cpp",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "MoE-LoRA",
+      "aliases": [
+        "MoELoRA"
+      ],
+      "paper_count": 3
+    },
+    {
+      "name": "GQA",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "MMR",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "Grouped Query Attention",
+      "aliases": [
+        "Grouped-Query Attention"
+      ],
+      "paper_count": 3
+    },
+    {
+      "name": "knowledge graphs",
+      "aliases": [
+        "Knowledge Graphs"
+      ],
+      "paper_count": 3
+    },
+    {
+      "name": "knowledge graph",
+      "aliases": [
+        "Knowledge Graph"
+      ],
+      "paper_count": 3
+    },
+    {
+      "name": "rerankers",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "ReAct",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "AdaLoRA",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "Qwen3-8B",
+      "aliases": [],
+      "paper_count": 3
+    },
+    {
+      "name": "layer normalization",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "MS MARCO",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "TriviaQA",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "TopK",
+      "aliases": [
+        "top-K"
+      ],
+      "paper_count": 2
+    },
+    {
+      "name": "Softmax",
+      "aliases": [
+        "softmax"
+      ],
+      "paper_count": 2
+    },
+    {
+      "name": "language models",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "HotpotQA",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "Sparse Transformers",
+      "aliases": [
+        "sparse Transformers"
+      ],
+      "paper_count": 2
+    },
+    {
+      "name": "SuperGLUE",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "GPT",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "BART",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "parameter-efficient transfer learning",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "adapters",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "DeBERTa",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "BigBird",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "gradient descent",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "expectation-maximization",
+      "aliases": [
+        "Expectation-Maximization"
+      ],
+      "paper_count": 2
+    },
+    {
+      "name": "instruction tuning",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "long-range-arena",
+      "aliases": [
+        "Long Range Arena"
+      ],
+      "paper_count": 2
+    },
+    {
+      "name": "S4",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "imitation learning",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "Gopher",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "few-shot learning",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "OPT",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "block-sparse attention",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "GPT-4",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "DoRA",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "HippoRAG2",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "Model Context Protocol",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "low-rank adaptation",
+      "aliases": [
+        "Low-Rank Adaptation"
+      ],
+      "paper_count": 2
+    },
+    {
+      "name": "full attention",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "DeepSeek Sparse Attention",
+      "aliases": [
+        "Deepseek Sparse Attention"
+      ],
+      "paper_count": 2
+    },
+    {
+      "name": "adaptive retrieval",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "personalized PageRank",
+      "aliases": [
+        "Personalized PageRank"
+      ],
+      "paper_count": 2
+    },
+    {
+      "name": "FlashInfer",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "LongMemEval",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "knowledge distillation",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "graph neural networks",
+      "aliases": [
+        "Graph Neural Networks"
+      ],
+      "paper_count": 2
+    },
+    {
+      "name": "temperature sampling",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "vLLM",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "DIVE",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "on-policy self-distillation",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "Graph Neural Network",
+      "aliases": [
+        "graph neural network"
+      ],
+      "paper_count": 2
+    },
+    {
+      "name": "Mem0",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "Qwen",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "Q=K-V",
+      "aliases": [
+        "Q-K=V"
+      ],
+      "paper_count": 2
+    },
+    {
+      "name": "context parallelism",
+      "aliases": [
+        "Context Parallelism"
+      ],
+      "paper_count": 2
+    },
+    {
+      "name": "next-token prediction",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "cross-attention",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "actor-critic",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "supervised fine-tuning",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "dense retrieval",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "SAGE",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "ATMA",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "GPT-4o",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "SHIFT",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "prefix caching",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "SmartRAG",
+      "aliases": [
+        "SMART-RAG"
+      ],
+      "paper_count": 2
+    },
+    {
+      "name": "SDPA",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "LightRAG",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "Hierarchical Global Attention",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "RMSNorm",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "GPT-5.4",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "VLM",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "Markov decision process",
+      "aliases": [
+        "Markov Decision Process"
+      ],
+      "paper_count": 2
+    },
+    {
+      "name": "FAISS",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "vector search",
+      "aliases": [
+        "vector-search"
+      ],
+      "paper_count": 2
+    },
+    {
+      "name": "LogSumExp",
+      "aliases": [
+        "log-sum-exp"
+      ],
+      "paper_count": 2
+    },
+    {
+      "name": "contrastive learning",
+      "aliases": [],
+      "paper_count": 2
+    },
+    {
+      "name": "parametric memory",
+      "aliases": [],
+      "paper_count": 2
+    }
+  ],
+  "links": [
+    {
+      "arxiv_id": "1405.5869",
+      "method": "Locality Sensitive Hashing",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1409.0473",
+      "method": "encoder-decoder",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1606.05250",
+      "method": "SQuAD",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "1607.06450",
+      "method": "layer normalization",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "1611.09268",
+      "method": "MS MARCO",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "1704.00051",
+      "method": "multitask learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1705.03551",
+      "method": "TriviaQA",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "1705.03551",
+      "method": "SQuAD",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1802.05751",
+      "method": "encoder-decoder",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1803.05457",
+      "method": "SQuAD",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1804.07461",
+      "method": "GLUE",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "1805.02867",
+      "method": "Softmax",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1805.02867",
+      "method": "TopK",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1806.02847",
+      "method": "language models",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1809.09600",
+      "method": "HotpotQA",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "1810.04805",
+      "method": "BERT",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "1811.01241",
+      "method": "RAG",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "1812.01194",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1901.02860",
+      "method": "positional encoding",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1901.04085",
+      "method": "BERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1902.00751",
+      "method": "BERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1904.10509",
+      "method": "Sparse Transformers",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "1905.00537",
+      "method": "SuperGLUE",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "1905.00537",
+      "method": "GLUE",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1906.00300",
+      "method": "BM25",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1907.10529",
+      "method": "BERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1907.11692",
+      "method": "BERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1908.08167",
+      "method": "BERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1908.08593",
+      "method": "BERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1909.01066",
+      "method": "BERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1909.08053",
+      "method": "layer normalization",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1909.11942",
+      "method": "BERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1910.13461",
+      "method": "BART",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "1910.13461",
+      "method": "BERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1910.13461",
+      "method": "GPT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1910.13461",
+      "method": "RoBERTa",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1911.02972",
+      "method": "BERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1911.02972",
+      "method": "RoBERTa",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "1911.03868",
+      "method": "BERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2001.04451",
+      "method": "Reformer",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2001.04451",
+      "method": "Locality Sensitive Hashing",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2004.03829",
+      "method": "parameter-efficient transfer learning",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2004.05150",
+      "method": "Longformer",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2004.05150",
+      "method": "RoBERTa",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2004.12832",
+      "method": "ColBERT",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2004.12832",
+      "method": "BERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2005.00247",
+      "method": "adapters",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2005.04611",
+      "method": "BERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2005.11401",
+      "method": "RAG",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2005.14165",
+      "method": "GPT-3",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2006.03654",
+      "method": "DeBERTa",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2006.03654",
+      "method": "RoBERTa",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2006.04768",
+      "method": "Linformer",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2006.04862",
+      "method": "Sparse Transformers",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2006.16236",
+      "method": "linear transformers",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2007.00808",
+      "method": "BERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2007.01282",
+      "method": "TriviaQA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2007.14062",
+      "method": "BigBird",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2007.14062",
+      "method": "sparse attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2009.03300",
+      "method": "GPT-3",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2009.06732",
+      "method": "Reformer",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2009.06732",
+      "method": "Linformer",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2009.06732",
+      "method": "Longformer",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2011.04006",
+      "method": "Reformer",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2011.04006",
+      "method": "Linformer",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2011.04006",
+      "method": "linear transformers",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2011.04006",
+      "method": "Longformer",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2012.07805",
+      "method": "GPT-2",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2012.13255",
+      "method": "RoBERTa",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2012.13255",
+      "method": "gradient descent",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2101.00121",
+      "method": "GLUE",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2101.00121",
+      "method": "SuperGLUE",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2101.00190",
+      "method": "prefix-tuning",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2101.00190",
+      "method": "GPT-2",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2101.00190",
+      "method": "BART",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2103.00020",
+      "method": "CLIP",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2104.06599",
+      "method": "gradient descent",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2104.07567",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2104.08691",
+      "method": "prefix-tuning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2106.04647",
+      "method": "adapters",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2106.05346",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2106.05346",
+      "method": "expectation-maximization",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2106.09685",
+      "method": "LoRA",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2106.09685",
+      "method": "GPT-3",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2106.09685",
+      "method": "RoBERTa",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2106.09685",
+      "method": "DeBERTa",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2106.09685",
+      "method": "GPT-2",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2106.10199",
+      "method": "BitFit",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2106.10199",
+      "method": "BERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2109.01652",
+      "method": "instruction tuning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2110.04366",
+      "method": "parameter-efficient transfer learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2110.08207",
+      "method": "multitask learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2110.15343",
+      "method": "Locality Sensitive Hashing",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2110.15343",
+      "method": "long-range-arena",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2111.00396",
+      "method": "S4",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2111.00396",
+      "method": "state space model",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2112.04426",
+      "method": "BERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2112.09118",
+      "method": "BM25",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2112.09118",
+      "method": "MS MARCO",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2112.09332",
+      "method": "GPT-3",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2112.09332",
+      "method": "imitation learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2112.11446",
+      "method": "Gopher",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2203.02155",
+      "method": "InstructGPT",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2203.02155",
+      "method": "GPT-3",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2203.15556",
+      "method": "Gopher",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2203.15556",
+      "method": "GPT-3",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2204.02311",
+      "method": "few-shot learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2204.07705",
+      "method": "InstructGPT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2205.01068",
+      "method": "OPT",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2205.01068",
+      "method": "GPT-3",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2205.14135",
+      "method": "FlashAttention",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2205.14135",
+      "method": "block-sparse attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2208.03299",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2210.01296",
+      "method": "OPT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2212.10496",
+      "method": "InstructGPT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2302.13971",
+      "method": "LLaMA",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2303.16199",
+      "method": "RoBERTa",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2304.03277",
+      "method": "GPT-4",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2304.03277",
+      "method": "LLaMA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2305.06983",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2305.14314",
+      "method": "QLoRA",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2305.14314",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2305.14314",
+      "method": "LLaMA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2306.05685",
+      "method": "LLaMA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2307.08691",
+      "method": "FlashAttention-2",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2307.08691",
+      "method": "FlashAttention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2310.11511",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2312.00752",
+      "method": "Mamba",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2312.00752",
+      "method": "linear attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2401.18059",
+      "method": "RAPTOR",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2401.18059",
+      "method": "GPT-4",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2402.09353",
+      "method": "DoRA",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2402.09353",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2404.16130",
+      "method": "GraphRAG",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2404.16130",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2506.05928",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2506.05928",
+      "method": "Mixture-of-Experts",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2509.19633",
+      "method": "Mamba",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2512.16883",
+      "method": "reinforcement learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2512.20920",
+      "method": "Mixture-of-Experts",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2601.06471",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2601.19927",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2602.03681",
+      "method": "Gated DeltaNet",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2602.03681",
+      "method": "linear attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2602.03681",
+      "method": "softmax attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2602.04926",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2602.04926",
+      "method": "HippoRAG2",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2602.04998",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2602.05152",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2602.05152",
+      "method": "query expansion",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2602.05728",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2602.05728",
+      "method": "RoBERTa",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2602.06283",
+      "method": "Locality Sensitive Hashing",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2602.06283",
+      "method": "FlashAttention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2602.13320",
+      "method": "Model Context Protocol",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2602.13647",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2602.14470",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2602.15814",
+      "method": "BERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2602.18283",
+      "method": "linear attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2602.18283",
+      "method": "softmax attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2602.22266",
+      "method": "S4",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.01526",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.06492",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.09192",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.17484",
+      "method": "FlashAttention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.17787",
+      "method": "LoCoMo",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.19281",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.20286",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.20403",
+      "method": "low-rank adaptation",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.20997",
+      "method": "sparse attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.22300",
+      "method": "FlashAttention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.23533",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.23533",
+      "method": "BM25",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.25340",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.25737",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.26380",
+      "method": "sliding-window attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.26380",
+      "method": "full attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.26557",
+      "method": "retrieval-augmented generation",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.28458",
+      "method": "DeepSeek Sparse Attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.29002",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2603.29002",
+      "method": "sparse attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.00715",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.00901",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.01733",
+      "method": "BM25",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.01733",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.01733",
+      "method": "query expansion",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.01733",
+      "method": "adaptive retrieval",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.03260",
+      "method": "FlashAttention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.04457",
+      "method": "reinforcement learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.07766",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.07766",
+      "method": "RoPE",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.08920",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.10734",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.12766",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.12798",
+      "method": "FlashAttention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.15180",
+      "method": "FlashAttention-2",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.15771",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.20470",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.20844",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.20844",
+      "method": "personalized PageRank",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.22808",
+      "method": "block-sparse attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.24334",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.25313",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2604.27600",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.00505",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.01664",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.01910",
+      "method": "FlashInfer",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.03312",
+      "method": "LongMemEval",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.03989",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.04447",
+      "method": "knowledge distillation",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.04447",
+      "method": "parameter-efficient fine-tuning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.05409",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.05538",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.05806",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.05913",
+      "method": "Mamba",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.06183",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.06733",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.07273",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.07273",
+      "method": "CLIP",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.07302",
+      "method": "GLUE",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.07706",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.08133",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.08587",
+      "method": "Gated DeltaNet",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.09942",
+      "method": "reinforcement learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.09942",
+      "method": "graph neural networks",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.10032",
+      "method": "language models",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.10114",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.10544",
+      "method": "RULER",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.10547",
+      "method": "linear attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.10547",
+      "method": "reinforcement learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.10875",
+      "method": "Group Relative Policy Optimization",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.11936",
+      "method": "temperature sampling",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.12019",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.12335",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.13784",
+      "method": "vLLM",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.13784",
+      "method": "llama.cpp",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.13833",
+      "method": "state-space models",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.14055",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.14055",
+      "method": "prefix-tuning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.14589",
+      "method": "rotary position embeddings",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.14589",
+      "method": "LLaMA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.15172",
+      "method": "positional encoding",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.17989",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.18271",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.18490",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.18753",
+      "method": "FlashAttention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.18775",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.18848",
+      "method": "Mixture-of-Experts",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.19726",
+      "method": "FlashAttention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.20689",
+      "method": "DIVE",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2605.21147",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.22511",
+      "method": "GRPO",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.22511",
+      "method": "on-policy self-distillation",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.24168",
+      "method": "FlashInfer",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.24518",
+      "method": "sparse attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.24518",
+      "method": "DeepSeek Sparse Attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.24930",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.25039",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.25565",
+      "method": "MoE-LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.25716",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.26356",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.27164",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.27164",
+      "method": "GraphRAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.27194",
+      "method": "DIVE",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2605.27968",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.28093",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.28120",
+      "method": "GraphRAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.28120",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.28524",
+      "method": "Graph Neural Network",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.28732",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.28732",
+      "method": "Mem0",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.29075",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.29168",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.29498",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.30229",
+      "method": "positional encoding",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.30790",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.31367",
+      "method": "state-space models",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2605.31377",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.00382",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.00593",
+      "method": "reinforcement learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.00610",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.00610",
+      "method": "GraphRAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.00944",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.01240",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.01379",
+      "method": "LLaMA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.01379",
+      "method": "Qwen",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.02002",
+      "method": "low-rank adaptation",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2606.02002",
+      "method": "CLIP",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.03928",
+      "method": "FlashAttention-2",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.03979",
+      "method": "reinforcement learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.04032",
+      "method": "Q=K-V",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2606.04032",
+      "method": "Q=K-V",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2606.04032",
+      "method": "GQA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.04231",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.04302",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.04325",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.04351",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.05658",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.05724",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.05875",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.05899",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.06054",
+      "method": "Mem0",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.06154",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.06474",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.06902",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.06902",
+      "method": "DoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.07235",
+      "method": "MMR",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.07703",
+      "method": "FlashAttention-2",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.08151",
+      "method": "BM25",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.08397",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.08397",
+      "method": "BM25",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.09316",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.09401",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.10464",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.10488",
+      "method": "parameter-efficient fine-tuning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.10617",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.10921",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.11033",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.11350",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.11712",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.12883",
+      "method": "LoRA",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2606.12883",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.12895",
+      "method": "long-range-arena",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.13392",
+      "method": "Grouped Query Attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.14243",
+      "method": "retrieval-augmented generation",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.14275",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.14753",
+      "method": "expectation-maximization",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.14753",
+      "method": "GPT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.14885",
+      "method": "BM25",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.14885",
+      "method": "ColBERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.15179",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.15638",
+      "method": "Mamba",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.15734",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.15963",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.15971",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.15971",
+      "method": "knowledge graphs",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.16093",
+      "method": "Grouped Query Attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.16243",
+      "method": "GPT-2",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.16316",
+      "method": "Group Relative Policy Optimization",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.16384",
+      "method": "context parallelism",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.16817",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.16817",
+      "method": "reinforcement learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.17856",
+      "method": "GraphRAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.18310",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.18508",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.18850",
+      "method": "knowledge graph",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.19172",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.19396",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.19549",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.19692",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.19989",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.20333",
+      "method": "next-token prediction",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.20553",
+      "method": "parameter-efficient fine-tuning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.20553",
+      "method": "BERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.20553",
+      "method": "GPT-2",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.21082",
+      "method": "cross-attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.21100",
+      "method": "Mixture-of-Experts",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.21848",
+      "method": "KV cache",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.21943",
+      "method": "GRPO",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.21943",
+      "method": "actor-critic",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.21943",
+      "method": "temperature sampling",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.22082",
+      "method": "supervised fine-tuning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.22375",
+      "method": "knowledge graph",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.22541",
+      "method": "Mixture-of-Experts",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.22681",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.22778",
+      "method": "BM25",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.22778",
+      "method": "dense retrieval",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.22778",
+      "method": "rerankers",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.22874",
+      "method": "FlashAttention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.23695",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.23961",
+      "method": "TopK",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.24033",
+      "method": "RoPE",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.24331",
+      "method": "instruction tuning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.24331",
+      "method": "Mixture-of-Experts",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.24396",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.24623",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.24623",
+      "method": "SAGE",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.25156",
+      "method": "ATMA",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2606.25338",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.26183",
+      "method": "Mixture-of-Experts",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.26290",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.26379",
+      "method": "cross-attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.26439",
+      "method": "ColBERT",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.26472",
+      "method": "FlashAttention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.26762",
+      "method": "KV cache",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.26807",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.27247",
+      "method": "GPT-4o",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.27748",
+      "method": "linear attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.27786",
+      "method": "SHIFT",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2606.27786",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.27791",
+      "method": "full attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.27791",
+      "method": "sliding-window attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.27880",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.28349",
+      "method": "retrieval-augmented generation",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.28367",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.28367",
+      "method": "query expansion",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.28447",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.28447",
+      "method": "knowledge graphs",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.28565",
+      "method": "prefix caching",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.28876",
+      "method": "LLaMA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.28876",
+      "method": "Qwen",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.28876",
+      "method": "HotpotQA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.28999",
+      "method": "FlashAttention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.29090",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.29328",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.29328",
+      "method": "MMR",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.29328",
+      "method": "SmartRAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.29360",
+      "method": "FlashAttention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.29360",
+      "method": "SDPA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.29399",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.29399",
+      "method": "LightRAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.29399",
+      "method": "GraphRAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.29399",
+      "method": "RAPTOR",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.29706",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.29844",
+      "method": "sparse attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.29959",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.30062",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.30093",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.30518",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.30709",
+      "method": "Hierarchical Global Attention",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2606.30709",
+      "method": "rotary position embeddings",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.31093",
+      "method": "KV cache",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.31432",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.31432",
+      "method": "MoE-LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.31564",
+      "method": "ReAct",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.31717",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2606.31813",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.00162",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.00162",
+      "method": "MoE-LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.00725",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.00725",
+      "method": "MMR",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.01817",
+      "method": "FlashAttention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.01817",
+      "method": "SDPA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.01935",
+      "method": "ATMA",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2607.02158",
+      "method": "AdaLoRA",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2607.02158",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.02158",
+      "method": "QLoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.02158",
+      "method": "BitFit",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.02262",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.02303",
+      "method": "linear attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.02303",
+      "method": "RMSNorm",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.02509",
+      "method": "Qwen3-8B",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.02574",
+      "method": "KV cache",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.02584",
+      "method": "FlashAttention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.02640",
+      "method": "KV cache",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.03482",
+      "method": "state space model",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.03589",
+      "method": "state-space models",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.03652",
+      "method": "LLaMA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.03680",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.03680",
+      "method": "RoBERTa",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.04302",
+      "method": "FlashAttention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.04302",
+      "method": "RoPE",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.04306",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.05475",
+      "method": "llama.cpp",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.05577",
+      "method": "GraphRAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.05625",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.05711",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.05752",
+      "method": "supervised fine-tuning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.06534",
+      "method": "Graph Neural Network",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.06601",
+      "method": "Mixture-of-Experts",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.06621",
+      "method": "RoPE",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.06918",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.07388",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.07740",
+      "method": "RoPE",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.08032",
+      "method": "KV cache",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.09084",
+      "method": "parameter-efficient fine-tuning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.09172",
+      "method": "vLLM",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.09172",
+      "method": "prefix caching",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.09443",
+      "method": "CLIP",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.10151",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.10198",
+      "method": "GPT-5.4",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.10491",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.10694",
+      "method": "actor-critic",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2607.10694",
+      "method": "reinforcement learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.10994",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.11159",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.11159",
+      "method": "graph neural networks",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.11159",
+      "method": "GraphRAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.11159",
+      "method": "LightRAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.11211",
+      "method": "RoPE",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.11211",
+      "method": "KV cache",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.11798",
+      "method": "VLM",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.12111",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.12717",
+      "method": "Markov decision process",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.12789",
+      "method": "FlashAttention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.13093",
+      "method": "KV cache",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.13157",
+      "method": "LongMemEval",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.13386",
+      "method": "Mixture-of-Experts",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.13386",
+      "method": "GPT-4o",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.13591",
+      "method": "Markov decision process",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.14385",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.14571",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.14661",
+      "method": "SmartRAG",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2607.14952",
+      "method": "GRPO",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.15105",
+      "method": "Hierarchical Global Attention",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2607.15105",
+      "method": "QLoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.15650",
+      "method": "context parallelism",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.15738",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.15738",
+      "method": "FAISS",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.15738",
+      "method": "BM25",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.16190",
+      "method": "FlashAttention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.16431",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.16554",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.16580",
+      "method": "QLoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.16604",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.16604",
+      "method": "CLIP",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.17108",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.17146",
+      "method": "RMSNorm",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.17146",
+      "method": "rotary position embeddings",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.17146",
+      "method": "softmax attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.17205",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.17377",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.17419",
+      "method": "FlashAttention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.17419",
+      "method": "Gated DeltaNet",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.17742",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.17935",
+      "method": "Group Relative Policy Optimization",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.17935",
+      "method": "knowledge graphs",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.17935",
+      "method": "HippoRAG2",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.18039",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.18039",
+      "method": "BM25",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.18225",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.18225",
+      "method": "vector search",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.18228",
+      "method": "Qwen3-8B",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.18293",
+      "method": "on-policy self-distillation",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.18293",
+      "method": "multitask learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.18302",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.18759",
+      "method": "rotary position embeddings",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2607.18759",
+      "method": "Softmax",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.18759",
+      "method": "linear attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.18917",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.19238",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.19301",
+      "method": "GraphRAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.19301",
+      "method": "adaptive retrieval",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.19326",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.19391",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.19391",
+      "method": "AdaLoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.19391",
+      "method": "BitFit",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.19398",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.19398",
+      "method": "imitation learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.19398",
+      "method": "reinforcement learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.19456",
+      "method": "Grouped Query Attention",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2607.19456",
+      "method": "KV cache",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.19592",
+      "method": "knowledge distillation",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.19747",
+      "method": "rerankers",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.19830",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.20301",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.20524",
+      "method": "RoPE",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.20561",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.20757",
+      "method": "LogSumExp",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.20913",
+      "method": "parameter-efficient fine-tuning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.20981",
+      "method": "Mixture-of-Experts",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.21000",
+      "method": "Mamba",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.21074",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.21128",
+      "method": "sliding-window attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.21324",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.21333",
+      "method": "SHIFT",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2607.21333",
+      "method": "contrastive learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.21333",
+      "method": "next-token prediction",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.21405",
+      "method": "rotary position embeddings",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.21498",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.21535",
+      "method": "linear attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.21625",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.21680",
+      "method": "QLoRA",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2607.21680",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.21680",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.21752",
+      "method": "BigBird",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.21752",
+      "method": "Longformer",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.21911",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.21927",
+      "method": "sparse attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.22251",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.22251",
+      "method": "AdaLoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.22300",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.22592",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.22625",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.22690",
+      "method": "LoCoMo",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.22854",
+      "method": "llama.cpp",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.22962",
+      "method": "LoCoMo",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.23006",
+      "method": "RAPTOR",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.23335",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.23335",
+      "method": "GQA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.23446",
+      "method": "BM25",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.23446",
+      "method": "FAISS",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.23607",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.23711",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.23711",
+      "method": "state space model",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.23711",
+      "method": "encoder-decoder",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.23838",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.24030",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.24030",
+      "method": "Mixture-of-Experts",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.24165",
+      "method": "rerankers",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.24232",
+      "method": "SAGE",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2607.24232",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.24475",
+      "method": "GraphRAG",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2607.24475",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.24554",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.24555",
+      "method": "LogSumExp",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.24555",
+      "method": "RULER",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.24663",
+      "method": "BM25",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.24663",
+      "method": "ReAct",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.24663",
+      "method": "Model Context Protocol",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.24826",
+      "method": "personalized PageRank",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.24826",
+      "method": "BM25",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.24838",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.24861",
+      "method": "GraphRAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.24984",
+      "method": "GraphRAG",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2607.24984",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.25091",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.25135",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.25180",
+      "method": "contrastive learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.25357",
+      "method": "sliding-window attention",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.25357",
+      "method": "state-space models",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.25357",
+      "method": "linear transformers",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.25507",
+      "method": "rotary position embeddings",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.25583",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.25583",
+      "method": "QLoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.25614",
+      "method": "parametric memory",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.25794",
+      "method": "CLIP",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.25794",
+      "method": "VLM",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.26017",
+      "method": "parametric memory",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.26024",
+      "method": "few-shot learning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.26071",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.26339",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.26470",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.26497",
+      "method": "BM25",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.26497",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.26497",
+      "method": "dense retrieval",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.26604",
+      "method": "retrieval-augmented generation",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.26775",
+      "method": "rotary position embeddings",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.27136",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.27182",
+      "method": "knowledge graph",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.27187",
+      "method": "LLaMA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.27269",
+      "method": "GQA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.27269",
+      "method": "rotary position embeddings",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.27353",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.27497",
+      "method": "prefix-tuning",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.27562",
+      "method": "ReAct",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.27562",
+      "method": "GRPO",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.27680",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.27918",
+      "method": "GraphRAG",
+      "type": "INTRODUCES"
+    },
+    {
+      "arxiv_id": "2607.28229",
+      "method": "GPT-5.4",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.28263",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.28263",
+      "method": "Qwen3-8B",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.28263",
+      "method": "RULER",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.28292",
+      "method": "LoRA",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.28397",
+      "method": "RAG",
+      "type": "USES"
+    },
+    {
+      "arxiv_id": "2607.28397",
+      "method": "vector search",
+      "type": "USES"
+    }
+  ]
+}
