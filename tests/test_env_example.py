@@ -59,3 +59,26 @@ def test_example_covers_every_setting_config_reads():
 
     missing = referenced - documented - internal
     assert not missing, f".env.example does not mention: {sorted(missing)}"
+
+
+def test_blank_readonly_credentials_fall_back_to_the_main_account(monkeypatch):
+    """An empty variable is "", not the getenv default.
+
+    .env.example ships NEO4J_READONLY_USER blank and documents that it reuses
+    NEO4J_USER. Reading it with a getenv default silently produces an empty
+    username, which the driver rejects as an invalid auth token.
+    """
+    import importlib
+
+    monkeypatch.setenv("NEO4J_USER", "neo4j")
+    monkeypatch.setenv("NEO4J_PASSWORD", "secret")
+    monkeypatch.setenv("NEO4J_READONLY_USER", "")
+    monkeypatch.setenv("NEO4J_READONLY_PASSWORD", "")
+
+    import config
+
+    reloaded = importlib.reload(config)
+    assert reloaded.NEO4J_READONLY_USER == "neo4j"
+    assert reloaded.NEO4J_READONLY_PASSWORD == "secret"
+
+    importlib.reload(config)

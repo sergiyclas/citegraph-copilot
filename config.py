@@ -19,9 +19,9 @@ CACHE_DIR = Path(os.getenv("CACHE_DIR", BASE_DIR / "data" / ".cache"))
 
 # LLM providers
 LLM_PROVIDER = os.getenv("LLM_PROVIDER", "openai").lower()
-LLM_MODEL = os.getenv("LLM_MODEL", "")
-EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "")
-CRITIC_MODEL = os.getenv("CRITIC_MODEL", "")
+LLM_MODEL = os.getenv("LLM_MODEL", "").strip()
+EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "").strip()
+CRITIC_MODEL = os.getenv("CRITIC_MODEL", "").strip()
 
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY")
@@ -34,8 +34,12 @@ NEO4J_PASSWORD = os.getenv("NEO4J_PASSWORD", "citegraph")
 NEO4J_DATABASE = os.getenv("NEO4J_DATABASE", "neo4j")
 # Separate read-only credentials for the MCP server: a real privilege boundary,
 # not just an application-level check.
-NEO4J_READONLY_USER = os.getenv("NEO4J_READONLY_USER", NEO4J_USER)
-NEO4J_READONLY_PASSWORD = os.getenv("NEO4J_READONLY_PASSWORD", NEO4J_PASSWORD)
+#
+# `or` rather than a getenv default: a variable that is present but empty (which
+# is how .env.example ships it) returns "", not the default, and an empty
+# username reaches the driver as an invalid auth token.
+NEO4J_READONLY_USER = os.getenv("NEO4J_READONLY_USER") or NEO4J_USER
+NEO4J_READONLY_PASSWORD = os.getenv("NEO4J_READONLY_PASSWORD") or NEO4J_PASSWORD
 
 # Ports
 API_PORT = int(os.getenv("API_PORT", "8070"))

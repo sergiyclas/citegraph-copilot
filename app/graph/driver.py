@@ -43,9 +43,14 @@ def session(read_only: bool = False):
 
 
 def run_read(query: str, params: dict | None = None, read_only: bool = False) -> list[dict]:
-    """Execute a read query inside a read transaction and materialise the rows."""
+    """Execute a read query inside a read transaction and materialise the rows.
+
+    Parameters are passed as a mapping rather than keyword arguments: the
+    full-text search takes a parameter named ``query``, which as a keyword
+    collides with the driver's own positional ``query`` argument.
+    """
     with session(read_only=read_only) as s:
-        return s.execute_read(lambda tx: [record.data() for record in tx.run(query, **(params or {}))])
+        return s.execute_read(lambda tx: [record.data() for record in tx.run(query, params or {})])
 
 
 def close_drivers() -> None:
