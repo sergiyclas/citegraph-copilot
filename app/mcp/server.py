@@ -18,6 +18,8 @@ lifecycle and a human approval step, so it belongs to an A2A skill.
 import logging
 
 from fastmcp import FastMCP
+from starlette.requests import Request
+from starlette.responses import JSONResponse
 
 from app.mcp.guards import CypherNotAllowed
 from app.mcp.repository import Neo4jRepository, Repository
@@ -26,6 +28,23 @@ from config import MCP_PORT
 logger = logging.getLogger(__name__)
 
 mcp = FastMCP("citegraph")
+
+
+@mcp.custom_route("/health", methods=["GET"])
+async def health(request: Request) -> JSONResponse:
+    """Liveness for compose.
+
+    Reports unhealthy when the graph is unreachable rather than only when the
+    process is dead: a tool server that cannot read the graph answers every call
+    with an error, which is not a healthy state to hand downstream agents.
+    """
+    try:
+        counts = _repository.stats()
+    except Exception as exc:  # noqa: BLE001 - any driver failure means not ready
+        logger.warning("Health check failed: %s", exc)
+        return JSONResponse({"status": "unhealthy", "error": str(exc)}, status_code=503)
+
+    return JSONResponse({"status": "ok", "papers": counts.get("papers", 0)})
 
 _repository: Repository = Neo4jRepository()
 
