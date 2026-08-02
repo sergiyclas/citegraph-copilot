@@ -49,43 +49,56 @@ tools.
 
 <div align="center">
 
-![Answer with the evidence subgraph](docs/03-citation-highlight.png)
+![Asking a question and reading the evidence graph](docs/demo.gif)
 
-*Clicking a citation rings the paper it refers to and dims everything unconnected. The subgraph on
-the right is the evidence the answer was built from, with arrows showing who cited whom.*
+*A question, the papers that answer it, and the citations between them. Clicking `[2]` rings the
+paper it refers to and dims everything unconnected.*
+
+**[▶ Watch the full walkthrough](docs/demo.mp4)** – 79 s, including the approval gate
 
 </div>
+
+Nothing in the recording is staged. The answers, the graph and the coverage numbers are whatever the
+system produced on that run.
 
 <details>
 <summary><b>Every screen, and what it shows</b></summary>
 
 <br>
 
-**Empty state** – the corpus summary and the three classes of question this can answer that a flat
-retriever cannot.
+**Empty state** – the corpus, and the three classes of question a flat retriever cannot handle.
 
 ![Empty state](docs/01-empty-state.png)
 
-**An answer** – inline citations resolving to real papers, the evidence subgraph drawn beside it.
-Seeds are ringed; node size is how often a paper is cited *within this corpus*.
+**An answer** – inline citations resolving to real papers, the evidence subgraph beside it. Seeds are
+ringed; node size is how often a paper is cited *within this corpus*, so it reflects the graph on
+screen rather than a global number.
 
 ![Answer with graph](docs/02-answer-with-graph.png)
 
-**The approval gate** – coverage came out at 0.31, so the scout proposed papers instead of letting
-the assistant answer thinly. The card states why it is asking, what it will cost, and how each
-candidate connects to papers already held. Unchecking one excludes it.
+**A citation is a node** – clicking one rings the paper and highlights the citations touching it.
+
+![Citation highlight](docs/03-citation-highlight.png)
+
+**The trace** – which agent ran, what it decided, and why. Coverage is broken into its parts, so the
+routing decision can be audited rather than taken on trust.
+
+![Trace](docs/04-trace.png)
+
+**The approval gate** – coverage came out at 0.31, so the scout proposed papers instead of letting the
+assistant answer thinly. The card states why it is asking, what it will cost, and how each candidate
+connects to papers already held.
 
 ![Human approval](docs/05-human-approval.png)
 
-**Answering anyway** – rejecting the proposal answers from the existing corpus and reports the low
-coverage rather than padding the gap.
+**Edited, not rubber-stamped** – unchecking a paper excludes it from the ingest.
 
-![Answer after reject](docs/06-answer-after-reject.png)
+![Approval edited](docs/06-approval-edited.png)
 
-**The trace** – which agent ran, what it decided, and why. Coverage is broken into its parts so the
-routing decision is auditable.
+**Declining** – answering from the existing corpus and reporting the low coverage, rather than padding
+the gap.
 
-![Trace](docs/07-trace.png)
+![Answer after reject](docs/07-answer-after-reject.png)
 
 </details>
 

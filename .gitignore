@@ -35,3 +35,4 @@ data/.cache/
 # Working notes, never published
 HANDOFF.md
 .claude/
+docs/.capture
