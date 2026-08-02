@@ -60,10 +60,15 @@ async def evidence_subgraph(arguments: dict[str, Any]) -> dict:
 
     seeds = await _seed_papers(question, min(k, MAX_SEEDS), int(year_from) if year_from else None)
     if not seeds:
-        return {"seeds": [], "evidence": [], "edges": [],
+        return {"seeds": [], "evidence": [], "edges": [], "seed_scores": [],
                 "note": "Nothing in the graph matched this question."}
 
     seed_ids = [s["arxiv_id"] for s in seeds]
+    # Similarity of the best matches, so the caller can tell "the graph is about
+    # this" from "these are merely the nearest of whatever is in here". A vector
+    # search always returns k rows, including for a question the corpus has
+    # nothing to say about.
+    seed_scores = [round(float(s["score"]), 4) for s in seeds if s.get("score") is not None]
     query, params = queries.evidence_subgraph(seed_ids, hops=hops, limit=int(arguments.get("limit", 30)))
     evidence = run_read(query, params)
 
@@ -72,6 +77,7 @@ async def evidence_subgraph(arguments: dict[str, Any]) -> dict:
 
     return {
         "seeds": seed_ids,
+        "seed_scores": seed_scores,
         "evidence": evidence,
         "edges": edges,
         "retrieval": "vector" if has_llm_key() else "fulltext",
