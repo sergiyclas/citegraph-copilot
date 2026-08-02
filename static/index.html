@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>citegraph copilot</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app">
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-mark">◈</span>
+      <div>
+        <h1>citegraph copilot</h1>
+        <p class="subtitle" id="corpus-summary">Loading the graph…</p>
+      </div>
+    </div>
+    <button id="clear" class="ghost-btn" type="button">New question</button>
+  </header>
+
+  <main class="workspace">
+    <section class="left-pane">
+      <div id="conversation" class="conversation">
+        <div id="empty-state" class="empty-state">
+          <p class="empty-title">Ask about the structure of a literature, not just its contents.</p>
+          <p class="empty-hint">
+            These are questions a flat similarity search cannot answer: they need an
+            ordered citation chain, a set difference, or a path between two ideas.
+          </p>
+          <button class="chip" type="button">What are the main follow-ups to FlashAttention that target long-context inference, and where do they disagree?</button>
+          <button class="chip" type="button">Where did rotary position embeddings come from, and which papers developed them?</button>
+          <button class="chip" type="button">Which papers use LoRA but not quantisation?</button>
+        </div>
+      </div>
+
+      <form id="chat-form" class="composer" autocomplete="off">
+        <input id="prompt" type="text" placeholder="Ask about the citation graph…" aria-label="Question">
+        <button id="send" type="submit">Ask</button>
+      </form>
+    </section>
+
+    <section class="right-pane">
+      <div class="pane-tabs">
+        <button class="tab is-active" data-tab="graph" type="button">Evidence graph</button>
+        <button class="tab" data-tab="trace" type="button">Trace</button>
+      </div>
+
+      <div class="pane-body">
+        <div id="graph-panel" class="panel is-active">
+          <canvas id="graph-canvas"></canvas>
+          <div id="graph-legend" class="legend">
+            <span><i class="dot dot-seed"></i>seed</span>
+            <span><i class="dot dot-paper"></i>paper</span>
+            <span><i class="dot dot-new"></i>newly ingested</span>
+            <span class="legend-note">size = citations within this corpus</span>
+          </div>
+          <p id="graph-placeholder" class="placeholder">The evidence subgraph will be drawn here.</p>
+        </div>
+
+        <div id="trace-panel" class="panel">
+          <ol id="trace" class="trace"></ol>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="/static/vendor/d3.v7.min.js"></script>
+<script src="/static/graph.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
