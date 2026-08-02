@@ -54,12 +54,13 @@ tools.
 *A question, the papers that answer it, and the citations between them. Clicking `[2]` rings the
 paper it refers to and dims everything unconnected.*
 
-**[▶ Watch the full walkthrough](docs/demo.mp4)** – 79 s, including the approval gate
+**[▶ Watch the full walkthrough](docs/demo.mp4)** – 73 s, including the approval gate
 
 </div>
 
 Nothing in the recording is staged. The answers, the graph and the coverage numbers are whatever the
-system produced on that run.
+system produced on that run. The GIF shortens the pauses where the model is working, since 28 of the
+73 recorded seconds were a typing indicator; the MP4 keeps the run at its real pace.
 
 <details>
 <summary><b>Every screen, and what it shows</b></summary>
