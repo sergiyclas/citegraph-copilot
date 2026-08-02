@@ -70,6 +70,10 @@ class FakeRepository:
             return None
         return {"both": [], "only_a": [PAPER], "only_b": [], "method_a": method_a, "method_b": method_b}
 
+    def stats(self):
+        self.calls.append(("stats",))
+        return {"papers": 800, "citations": 2456, "methods": 129, "authors": 4326}
+
     def raw_cypher(self, query, params):
         self.calls.append(("raw_cypher", query, params))
         from app.mcp.guards import assert_read_only
@@ -203,3 +207,31 @@ def test_repository_enforces_the_guard_before_touching_the_database():
 
     with pytest.raises(CypherNotAllowed):
         Neo4jRepository().raw_cypher("CREATE (:Paper)", None)
+
+
+async def test_health_reports_the_graph_size(repo):
+    """Compose polls this; it must fail when the graph is unreachable, not only
+    when the process is dead."""
+    from starlette.testclient import TestClient
+
+    app = server.mcp.http_app()
+    with TestClient(app) as client:
+        response = client.get("/health")
+
+    assert response.status_code == 200
+    assert response.json()["papers"] == 800
+
+
+async def test_health_is_unhealthy_when_the_graph_is_down(repo, monkeypatch):
+    def explode():
+        raise RuntimeError("bolt connection refused")
+
+    monkeypatch.setattr(repo, "stats", explode)
+
+    from starlette.testclient import TestClient
+
+    app = server.mcp.http_app()
+    with TestClient(app) as client:
+        response = client.get("/health")
+
+    assert response.status_code == 503
