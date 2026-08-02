@@ -12,13 +12,15 @@
 
 const GraphView = (() => {
   const COLOURS = {
-    seed: "#6aa9f4",
-    paper: "#4c6a8c",
-    fresh: "#6fcf97",
-    edge: "rgba(140, 160, 190, 0.28)",
-    edgeHot: "rgba(106, 169, 244, 0.85)",
-    label: "#c9cedb",
-    labelDim: "rgba(201, 206, 219, 0.45)",
+    seed: "#7cb0f5",
+    paper: "#4a627f",
+    fresh: "#6ecf9a",
+    edge: "rgba(126, 148, 180, 0.22)",
+    edgeHot: "rgba(124, 176, 245, 0.9)",
+    label: "#c3cad9",
+    labelDim: "rgba(168, 176, 192, 0.42)",
+    tooltipBg: "rgba(18, 21, 29, 0.97)",
+    tooltipBorder: "rgba(35, 41, 54, 1)",
   };
 
   let canvas, ctx, simulation;
@@ -329,8 +331,8 @@ const GraphView = (() => {
     if (x + width > rect.width) x = rect.width - width - 8;
     if (y < 4) y = node.y + 18;
 
-    ctx.fillStyle = "rgba(23, 26, 33, 0.96)";
-    ctx.strokeStyle = "rgba(39, 44, 55, 1)";
+    ctx.fillStyle = COLOURS.tooltipBg;
+    ctx.strokeStyle = COLOURS.tooltipBorder;
     ctx.lineWidth = 1;
     ctx.beginPath();
     ctx.roundRect(x, y, width, height, 8);
@@ -339,7 +341,7 @@ const GraphView = (() => {
 
     ctx.textAlign = "left";
     lines.forEach((line, index) => {
-      ctx.fillStyle = index === 0 ? "#e6e8ee" : "#9aa1b1";
+      ctx.fillStyle = index === 0 ? "#e8eaf0" : "#8b93a5";
       const text = line.length > 46 ? `${line.slice(0, 45)}…` : line;
       ctx.fillText(text, x + 10, y + 20 + index * 16);
     });
