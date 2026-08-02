@@ -24,14 +24,16 @@
     <section class="left-pane">
       <div id="conversation" class="conversation">
         <div id="empty-state" class="empty-state">
-          <p class="empty-title">Ask about the structure of a literature, not just its contents.</p>
+          <p class="empty-title">Ask about the structure of a literature,<br>not just its contents.</p>
           <p class="empty-hint">
-            These are questions a flat similarity search cannot answer: they need an
-            ordered citation chain, a set difference, or a path between two ideas.
+            A similarity search returns papers that read like your question. These need
+            something else: an ordered citation chain, a set difference, or a path
+            between two lines of work.
           </p>
-          <button class="chip" type="button">What are the main follow-ups to FlashAttention that target long-context inference, and where do they disagree?</button>
-          <button class="chip" type="button">Where did rotary position embeddings come from, and which papers developed them?</button>
-          <button class="chip" type="button">Which papers use LoRA but not quantisation?</button>
+          <p class="empty-label">Try one</p>
+          <button class="chip" type="button" data-kind="disagreement">What are the main follow-ups to FlashAttention that target long-context inference, and where do they disagree?</button>
+          <button class="chip" type="button" data-kind="lineage">Where did rotary position embeddings come from, and which papers developed them?</button>
+          <button class="chip" type="button" data-kind="difference">Which papers use LoRA but not quantisation?</button>
         </div>
       </div>
 
@@ -56,7 +58,7 @@
             <span><i class="dot dot-new"></i>newly ingested</span>
             <span class="legend-note">size = citations within this corpus</span>
           </div>
-          <p id="graph-placeholder" class="placeholder">The evidence subgraph will be drawn here.</p>
+          <p id="graph-placeholder" class="placeholder">The papers behind the answer appear here,<br>with the citations that connect them.</p>
         </div>
 
         <div id="trace-panel" class="panel">

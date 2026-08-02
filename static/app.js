@@ -71,10 +71,15 @@ function renderTrace(trace) {
 
     const extra = Object.entries(event)
       .filter(([key]) => !["step", "detail", "error"].includes(key))
-      .filter(([, value]) => value !== null && value !== undefined && value !== "")
-      .map(([key, value]) => `${key}: ${Array.isArray(value) ? value.join(", ") : value}`);
+      .filter(([, value]) => value !== null && value !== undefined && value !== "");
 
-    if (extra.length) item.append(el("div", "trace-extra", extra.join(" · ")));
+    if (extra.length) {
+      const row = el("div", "trace-extra");
+      extra.forEach(([key, value]) => {
+        row.append(el("em", null, `${key} ${Array.isArray(value) ? value.join(", ") : value}`));
+      });
+      item.append(row);
+    }
     traceList.append(item);
   });
 }
@@ -131,12 +136,14 @@ function renderAnswerBlock(payload) {
   wrap.append(renderAnswer(payload.answer || "", payload.evidence || [], payload.critique));
 
   const meta = el("div", "answer-meta");
-  meta.append(el("span", null, `${(payload.evidence || []).length} papers cited`));
+  meta.append(el("span", null, `${(payload.evidence || []).length} papers`));
   meta.append(el("span", null, `coverage ${Number(payload.coverage || 0).toFixed(2)}`));
 
   const unsupportedCount = (payload.critique && payload.critique.unsupported_count) || 0;
   if (unsupportedCount) {
-    meta.append(el("span", null, `${unsupportedCount} claim(s) flagged by the critic`));
+    const flag = el("span", "is-warn", `${unsupportedCount} flagged by the critic`);
+    flag.title = "Sentences the critic could not tie to the retrieved evidence";
+    meta.append(flag);
   }
   wrap.append(meta);
 
@@ -150,14 +157,18 @@ function renderApprovalCard(pending, threadId) {
   const card = el("div", "hitl-card");
   card.id = "hitl-card";
 
-  card.append(el("h3", null, `Ingest ${pending.papers.length} more papers?`));
+  const head = el("div", "hitl-head");
+  head.append(el("span", "hitl-badge", "your call"));
+  head.append(el("h3", null, `Ingest ${pending.papers.length} more papers?`));
+  card.append(head);
+
   card.append(
     el(
       "p",
       "hitl-sub",
-      `Coverage is ${Number(pending.coverage || 0).toFixed(2)}. These papers are cited by, or cite, ` +
-        `what the graph already holds. Approving adds them for every later question and costs about ` +
-        `${pending.estimated_tokens.toLocaleString()} tokens. Uncheck anything irrelevant.`
+      `Coverage came out at ${Number(pending.coverage || 0).toFixed(2)}, so the answer would be thin. ` +
+        `These papers cite, or are cited by, what the graph already holds. Approving adds them for ` +
+        `every later question and costs roughly ${pending.estimated_tokens.toLocaleString()} tokens.`
     )
   );
 
@@ -172,14 +183,16 @@ function renderApprovalCard(pending, threadId) {
 
     const body = el("div");
     body.append(el("div", "proposal-title", paper.title || paper.arxiv_id));
-    body.append(
-      el(
-        "div",
-        "proposal-meta",
-        `${paper.arxiv_id} · ${paper.year || "?"} · relevance ${paper.relevance} · ` +
-          `linked to ${paper.cited_by_seed} paper(s) already in the graph`
+
+    const meta = el("div", "proposal-meta");
+    meta.append(document.createTextNode(`${paper.arxiv_id} · ${paper.year || "?"} · `));
+    meta.append(el("span", "proposal-rel", `relevance ${paper.relevance}`));
+    meta.append(
+      document.createTextNode(
+        ` · linked to ${paper.cited_by_seed} paper${paper.cited_by_seed === 1 ? "" : "s"} already here`
       )
     );
+    body.append(meta);
 
     item.append(checkbox, body);
     list.append(item);
