@@ -74,7 +74,9 @@ async def resume_research(thread_id: str, request: ResumeRequest) -> dict:
     config = {"configurable": {"thread_id": thread_id}}
     graph = get_graph()
 
-    snapshot = graph.get_state(config)
+    # aget_state, not get_state: the async checkpointer rejects synchronous
+    # reads from the event loop thread.
+    snapshot = await graph.aget_state(config)
     if not snapshot.next:
         raise HTTPException(
             status_code=409,
@@ -97,7 +99,7 @@ async def resume_research(thread_id: str, request: ResumeRequest) -> dict:
 async def get_research(thread_id: str) -> dict:
     """Current state of a thread, so a reloaded page finds its approval card."""
     config = {"configurable": {"thread_id": thread_id}}
-    snapshot = get_graph().get_state(config)
+    snapshot = await get_graph().aget_state(config)
 
     if not snapshot.created_at:
         raise HTTPException(status_code=404, detail=f"No research thread {thread_id}.")
